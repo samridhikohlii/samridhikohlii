@@ -21,4 +21,4 @@
 
 ## Connect With Me
 - LinkedIn : [Samridhi Kohli](https://www.linkedin.com/in/samridhi-kohli-a1390a357/)
-- Email : welcome@krmangalam.edu.in
+- Email : samridhikohli21@gmail.com
